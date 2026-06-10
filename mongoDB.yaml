@@ -9,6 +9,8 @@ services:
       MONGO_INITDB_ROOT_PASSWORD: process.env.MONGO_INITDB_ROOT_PASSWORD
     ports:
       - "27017:27017"
+    volumes:
+      -  C:\Users\harsh\OneDrive\Desktop\data:/data/db
 
   mongo-express:
     image: mongo-express
