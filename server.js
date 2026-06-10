@@ -7,7 +7,7 @@ const PORT = 5050;
 app.use(express.urlencoded({ extended: true }));
 app.use(express.static("public"));
 
-const MONGO_URL = "mongodb://harsh:Harsh5667@localhost:27017";  // your password credentials here for Docker MongoDB Connection.
+const MONGO_URL = "mongodb://process.env.MONGO_INITDB_ROOT_USERNAME:process.env.MONGO_INITDB_ROOT_PASSWORD@localhost:27017";  // your password credentials here for Docker MongoDB Connection.
 const client = new MongoClient(MONGO_URL);
 
 //GET all users
