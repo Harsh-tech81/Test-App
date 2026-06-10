@@ -1,0 +1,8 @@
+FROM node
+
+ENV MONGO_INITDB_ROOT_USERNAME=harsh \
+    MONGO_INITDB_ROOT_PASSWORD=Harsh5667
+
+RUN mkdir -p TEST-APP
+COPY . /TEST-APP
+CMD ["node", "/TEST-APP/server.js"]
